@@ -4,7 +4,8 @@
 
 ### Learn • Build • Automate • Deploy
 
-A hands-on repository documenting my journey into modern DevOps and Cloud technologies through projects, notes, experiments, and practical implementations.
+Senior DevOps Engineer | 13+ years in enterprise engineering
+CI/CD, build and release automation, SCM modernization, AWS, Kubernetes/EKS, Terraform, and DevSecOps. This repository showcases hands-on cloud and automation projects.
 
 </div>
 
