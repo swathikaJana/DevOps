@@ -32,9 +32,9 @@ A hands-on repository documenting my journey into modern DevOps and Cloud techno
 | # | Project | Technologies | Status |
 |---|---|---|---|
 | 01 | [AWS Production-Style Web Application](https://github.com/swathikaJana/AWS_Production_Webapp) | EC2 • VPC • ALB • Auto Scaling • S3 | ✅ Completed |
-| 02 | [CICD Two-Tier WebApp](https://github.com/swathikaJana/CICD-Two-Tier-WebApp) | Jenkins • Docker • Git | 🚧 In Progress |
-| 03 | [Docker Multi-Container Application](https://github.com/swathikaJana/DevOps/blob/main/Project-2-Docker) | Docker • Compose • Networking | 🔜 Upcoming |
-| 04 | [AWS Infrastructure with Terraform](https://github.com/swathikaJana/DevOps/blob/main/Project-3-AWS-Terraform) | AWS • Terraform | 🔜 Upcoming |
+| 02 | [AWS Infrastructure with Terraform](https://github.com/swathikaJana/DevOps/blob/main/Project-3-AWS-Terraform) | AWS • Terraform | 🎯 Next |
+| 03 | [CICD Two-Tier WebApp](https://github.com/swathikaJana/CICD-Two-Tier-WebApp) | Jenkins • Docker • Git | 🚧 In Progress |
+| 04 | [Docker Multi-Container Application](https://github.com/swathikaJana/DevOps/blob/main/Project-2-Docker) | Docker • Compose • Networking | 🔜 Upcoming |
 | 05 | [Kubernetes Application Deployment](https://github.com/swathikaJana/DevOps/blob/main/Project-4-Kubernetes) | Docker • Kubernetes | 🔜 Upcoming |
 
 ---
