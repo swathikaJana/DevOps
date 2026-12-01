@@ -9,10 +9,12 @@ Led repository refactoring to prepare ClearCase content for migration into Git a
 - Built a script to refactor and classify files for the appropriate destination.
 - Used the script’s output as input to the process that placed ClearCase content into Git and Artifactory.
 
-### Workflow enforcement
+### Git hooks and merge controls
 
-- Reviewed existing ClearCase triggers and converted the required controls into Git hooks.
-- Implemented the hooks in Git repositories to enforce repository policies and permissions.
+- Converted required ClearCase trigger logic into client-side Git hooks.
+- Provided a wrapper that developers were required to use for Git operations, ensuring the hooks ran as part of the standard workflow.
+- Added validation to the API merge endpoint. If the required check failed, the endpoint blocked the merge request from proceeding.
+- This paired local checks with a merge-time control, so the merge endpoint remained the enforcement gate.
 
 ### Symlink management
 
