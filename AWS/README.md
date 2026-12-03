@@ -6,7 +6,7 @@ The documentation is organized based on different AWS learning areas.
 
 ## AWS Learning Areas
 
-| # | Topic | Description | Status |
+| # | Topic | Description | 
 |---|---|---|---|
 | 01 | [AWS Console](AWS-Console/README.md) | Learning and managing AWS services through AWS Management Console 
 | 02 | [AWS CLI](AWS-CLI/README.md) | Managing AWS services using command-line operations 
