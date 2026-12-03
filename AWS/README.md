@@ -8,12 +8,12 @@ The documentation is organized based on different AWS learning areas.
 
 | # | Topic | Description | Status |
 |---|---|---|---|
-| 01 | [AWS Console](AWS-Console/README.md) | Learning and managing AWS services through AWS Management Console | In Progress |
-| 02 | [AWS CLI](AWS-CLI/README.md) | Managing AWS services using command-line operations | In Progress |
-| 03 | [AWS DevOps](AWS-DevOps/README.md) | CI/CD pipelines and automation using AWS services | Upcoming |
-| 04 | [AWS Security](AWS-Security/README.md) | IAM, roles, policies and security services | Upcoming |
-| 05 | [AWS Containers](AWS-Containers/README.md) | ECR, ECS and EKS | Upcoming |
-| 06 | [AWS Infrastructure as Code](AWS-IaC/README.md) | Infrastructure provisioning using Terraform and CloudFormation | Upcoming |
+| 01 | [AWS Console](AWS-Console/README.md) | Learning and managing AWS services through AWS Management Console 
+| 02 | [AWS CLI](AWS-CLI/README.md) | Managing AWS services using command-line operations 
+| 03 | [AWS DevOps](AWS-DevOps/README.md) | CI/CD pipelines and automation using AWS services 
+| 04 | [AWS Security](AWS-Security/README.md) | IAM, roles, policies and security services 
+| 05 | [AWS Containers](AWS-Containers/README.md) | ECR, ECS and EKS 
+| 06 | [AWS Infrastructure as Code](AWS-IaC/README.md) | Infrastructure provisioning using Terraform and CloudFormation 
 
 ## AWS Services
 
